@@ -1,0 +1,14 @@
+doctype html
+html
+  head
+    title Connexion
+    link(rel="stylesheet", href="/style.css")
+  body
+    h1 Connexion
+    if error
+      p.error= error
+    form(action="/login", method="POST")
+      input(type="email", name="email", placeholder="Email")
+      input(type="password", name="password", placeholder="Mot de passe")
+      button(type="submit") Se connecter
+    a(href="/register") Vous n'avez pas de compte ? S'inscrire

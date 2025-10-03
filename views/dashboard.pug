@@ -1,0 +1,10 @@
+doctype html
+html
+  head
+    title Dashboard
+    link(rel="stylesheet", href="/style.css")
+  body
+    h1 Bonjour #{user.firstName}
+    p Bienvenue sur votre dashboard
+    if user.role === 'admin'
+      a(href="/admin") Accéder à l'administration

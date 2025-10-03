@@ -1,0 +1,19 @@
+doctype html
+html
+  head
+    title Inscription
+    link(rel="stylesheet", href="/style.css")
+  body
+    h1 Inscription
+    if errors.length
+      ul.errors
+        each err in errors
+          li= err
+    form(action="/register", method="POST")
+      input(type="text", name="firstName", placeholder="Prénom", value=firstName)
+      input(type="text", name="lastName", placeholder="Nom", value=lastName)
+      input(type="email", name="email", placeholder="Email", value=email)
+      input(type="password", name="password", placeholder="Mot de passe")
+      input(type="password", name="confirmPassword", placeholder="Confirmation du mot de passe")
+      button(type="submit") S'inscrire
+    a(href="/login") Vous avez déjà un compte ? Se connecter
